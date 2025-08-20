@@ -1,1 +1,4 @@
-# Errores-al-decorar-una-habitaci-n-infantil
+# Errores-al-decorar-una-habitación-infantil
+Para no cometer equivocaciones al momento de diseñar una habitación de niños es vital conocer cuáles son aquellos errores más comunes y así mantenerse lejos de ellos. El objetivo al crear su refugio, su lugar dentro de la casa, es que encuentre un espacio en el que pueda desarrollar su creatividad y sumergirse en mundos fantásticos, y para ello debemos brindarle un espacio cálido, cómodo y funcional.
+Veamos entonces cuáles son los conceptos que se deben evitar para asegurarnos de que el diseño se adapte a las necesidades del pequeño, haciéndolo parte también del proceso, consultando y valorando su opinión.
+Que los niños van a crecer es una realidad inevitable, pero eso no quiere decir entonces que se deba diseñar la habitación infantil adelantándose al futuro y eligiendo modelos de tamaño estandarizado. Es una equivocación ubicar un mueble de gran tamaño que nada tenga que ver con la altura del pequeño, el cual muy probablemente ocupará mucho espacio y restará libertad en el juego del menor, e incluso podría provocar que el niño se dañe.
